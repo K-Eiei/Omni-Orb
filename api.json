@@ -1,0 +1,315 @@
+{
+    "assetId": "e00362277a00362278jajp",
+    "audioLocale": "ja-JP",
+    "audioRole": "main",
+    "bifs": "https://vod-fy-mod.crunchyrollcdn.com/static/e00362277a00362278jajp/1/clean/bif-1781181103.bif?t=exp=1786010882~acl=/static/e00362277a00362278jajp/1/clean/bif-1781181103.bif~hmac=ff41d485cd2942cbd7b7ac2e3c6ff1ec0ba95b649e99ba94557841ae6ff6cd8a",
+    "burnedInLocale": "",
+    "captions": {},
+    "encodingProfile": "cranime2024",
+    "hardSubs": {
+        "en-US": {
+            "hlang": "en-US",
+            "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/0/en-US/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+            "quality": "adaptive"
+        },
+        "id-ID": {
+            "hlang": "id-ID",
+            "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/0/id-ID/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+            "quality": "adaptive"
+        },
+        "ms-MY": {
+            "hlang": "ms-MY",
+            "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/0/ms-MY/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+            "quality": "adaptive"
+        },
+        "de-DE": {
+            "hlang": "de-DE",
+            "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/0/de-DE/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+            "quality": "adaptive"
+        },
+        "es-419": {
+            "hlang": "es-419",
+            "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/0/es-419/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+            "quality": "adaptive"
+        },
+        "es-ES": {
+            "hlang": "es-ES",
+            "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/0/es-ES/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+            "quality": "adaptive"
+        },
+        "fr-FR": {
+            "hlang": "fr-FR",
+            "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/0/fr-FR/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+            "quality": "adaptive"
+        },
+        "it-IT": {
+            "hlang": "it-IT",
+            "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/0/it-IT/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+            "quality": "adaptive"
+        },
+        "pt-BR": {
+            "hlang": "pt-BR",
+            "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/0/pt-BR/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+            "quality": "adaptive"
+        },
+        "vi-VN": {
+            "hlang": "vi-VN",
+            "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/0/vi-VN/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+            "quality": "adaptive"
+        },
+        "ru-RU": {
+            "hlang": "ru-RU",
+            "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/0/ru-RU/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+            "quality": "adaptive"
+        },
+        "ar-SA": {
+            "hlang": "ar-SA",
+            "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/0/ar-SA/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+            "quality": "adaptive"
+        },
+        "th-TH": {
+            "hlang": "th-TH",
+            "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/0/th-TH/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+            "quality": "adaptive"
+        },
+        "zh-CN": {
+            "hlang": "zh-CN",
+            "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/0/zh-CN/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+            "quality": "adaptive"
+        },
+        "zh-HK": {
+            "hlang": "zh-HK",
+            "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/0/zh-HK/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+            "quality": "adaptive"
+        },
+        "none": {
+            "hlang": "none",
+            "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/1/clean/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+            "quality": "adaptive"
+        }
+    },
+    "packagingProfile": "static",
+    "playbackType": "on_demand",
+    "session": {
+        "noNetworkRetryCount": 3,
+        "noNetworkRetryIntervalSeconds": 30,
+        "noNetworkTimeoutSeconds": 370,
+        "renewSeconds": 270,
+        "endOfVideoUnloadSeconds": 300,
+        "maximumPauseSeconds": 900,
+        "sessionExpirationSeconds": 21600,
+        "usesStreamLimits": true
+    },
+    "subtitles": {
+        "en-US": {
+            "format": "ass",
+            "language": "en-US",
+            "url": "https://vod-fy-mod.crunchyrollcdn.com/static/e00362277a00362278jajp/1/clean/subtitle-590174-en-US-1782163161.ass?t=exp=1786010882~acl=/static/e00362277a00362278jajp/1/clean/subtitle-590174-en-US-1782163161.ass~hmac=926d2a30e5b6d073ebdcbaff380350f8858b0e58103ed6d41c4c398c8415624a"
+        },
+        "id-ID": {
+            "format": "ass",
+            "language": "id-ID",
+            "url": "https://vod-fy-mod.crunchyrollcdn.com/static/e00362277a00362278jajp/1/clean/subtitle-591366-id-ID-1782241508.ass?t=exp=1786010882~acl=/static/e00362277a00362278jajp/1/clean/subtitle-591366-id-ID-1782241508.ass~hmac=2a2b13d75c4d34f1b80e1f333a4825b77d62c92af5897288a1c19856f38706c7"
+        },
+        "ms-MY": {
+            "format": "ass",
+            "language": "ms-MY",
+            "url": "https://vod-fy-mod.crunchyrollcdn.com/static/e00362277a00362278jajp/1/clean/subtitle-591365-ms-MY-1782241465.ass?t=exp=1786010882~acl=/static/e00362277a00362278jajp/1/clean/subtitle-591365-ms-MY-1782241465.ass~hmac=e6313e2afc0a0e8d4593a88ef50f01505eac7d71cf16c84e3a9cfd2d476b4953"
+        },
+        "de-DE": {
+            "format": "ass",
+            "language": "de-DE",
+            "url": "https://vod-fy-mod.crunchyrollcdn.com/static/e00362277a00362278jajp/1/clean/subtitle-591499-de-DE-1782317434.ass?t=exp=1786010882~acl=/static/e00362277a00362278jajp/1/clean/subtitle-591499-de-DE-1782317434.ass~hmac=743a185e49c9bed8df740e099a06fd5b4a0c9aaa65c09fe49ab2f8eb3062b46e"
+        },
+        "es-419": {
+            "format": "ass",
+            "language": "es-419",
+            "url": "https://vod-fy-mod.crunchyrollcdn.com/static/e00362277a00362278jajp/1/clean/subtitle-591512-es-419-1782320253.ass?t=exp=1786010882~acl=/static/e00362277a00362278jajp/1/clean/subtitle-591512-es-419-1782320253.ass~hmac=d719052d1cd8a25e2c1b7b57e275f41b9635d5da552a84879f906f40c5a90265"
+        },
+        "es-ES": {
+            "format": "ass",
+            "language": "es-ES",
+            "url": "https://vod-fy-mod.crunchyrollcdn.com/static/e00362277a00362278jajp/1/clean/subtitle-591510-es-ES-1782320066.ass?t=exp=1786010882~acl=/static/e00362277a00362278jajp/1/clean/subtitle-591510-es-ES-1782320066.ass~hmac=f3e229a842e889995ff6facfa1a416c03cf4a70bff8fc1910f5ed25d45cedbd1"
+        },
+        "fr-FR": {
+            "format": "ass",
+            "language": "fr-FR",
+            "url": "https://vod-fy-mod.crunchyrollcdn.com/static/e00362277a00362278jajp/1/clean/subtitle-591318-fr-FR-1782233794.ass?t=exp=1786010882~acl=/static/e00362277a00362278jajp/1/clean/subtitle-591318-fr-FR-1782233794.ass~hmac=585de6659f5d8840f0f062e6d6fb578fb4dc8f3853e0d141cb6b794d40a46a44"
+        },
+        "it-IT": {
+            "format": "ass",
+            "language": "it-IT",
+            "url": "https://vod-fy-mod.crunchyrollcdn.com/static/e00362277a00362278jajp/1/clean/subtitle-591481-it-IT-1782311603.ass?t=exp=1786010882~acl=/static/e00362277a00362278jajp/1/clean/subtitle-591481-it-IT-1782311603.ass~hmac=7577c7b3f8cb55d601f17fbaf762b7a6296d1b36fc205a61bbcdc769dfa64f5b"
+        },
+        "pt-BR": {
+            "format": "ass",
+            "language": "pt-BR",
+            "url": "https://vod-fy-mod.crunchyrollcdn.com/static/e00362277a00362278jajp/1/clean/subtitle-588410-pt-BR-1781591963.ass?t=exp=1786010882~acl=/static/e00362277a00362278jajp/1/clean/subtitle-588410-pt-BR-1781591963.ass~hmac=a7f7b346ad54150c59f5762062791fed299de2d8a8b36438a94a2e80b8dd6c75"
+        },
+        "vi-VN": {
+            "format": "ass",
+            "language": "vi-VN",
+            "url": "https://vod-fy-mod.crunchyrollcdn.com/static/e00362277a00362278jajp/1/clean/subtitle-591362-vi-VN-1782241417.ass?t=exp=1786010882~acl=/static/e00362277a00362278jajp/1/clean/subtitle-591362-vi-VN-1782241417.ass~hmac=2fa01af80caf249d16ed8d68d41ada4948c30ffd7c933f324dd9363615a905b5"
+        },
+        "ru-RU": {
+            "format": "ass",
+            "language": "ru-RU",
+            "url": "https://vod-fy-mod.crunchyrollcdn.com/static/e00362277a00362278jajp/1/clean/subtitle-592587-ru-RU-1782332777.ass?t=exp=1786010882~acl=/static/e00362277a00362278jajp/1/clean/subtitle-592587-ru-RU-1782332777.ass~hmac=7a425f8dc26a3f69790de47203ef090cd930f48989afd23896188c0a37aafcf7"
+        },
+        "ar-SA": {
+            "format": "ass",
+            "language": "ar-SA",
+            "url": "https://vod-fy-mod.crunchyrollcdn.com/static/e00362277a00362278jajp/1/clean/subtitle-593311-ar-SA-1782336766.ass?t=exp=1786010882~acl=/static/e00362277a00362278jajp/1/clean/subtitle-593311-ar-SA-1782336766.ass~hmac=c9fce804ec2681d6ce2ed85ea992308a1bec3a905d66f779ba3057a8fdcd6c6b"
+        },
+        "th-TH": {
+            "format": "ass",
+            "language": "th-TH",
+            "url": "https://vod-fy-mod.crunchyrollcdn.com/static/e00362277a00362278jajp/1/clean/subtitle-591367-th-TH-1782241540.ass?t=exp=1786010882~acl=/static/e00362277a00362278jajp/1/clean/subtitle-591367-th-TH-1782241540.ass~hmac=42564c399ba3eee036656e2631509b5f31d4e5da1b64ab18650b55dcf2bfa049"
+        },
+        "zh-CN": {
+            "format": "ass",
+            "language": "zh-CN",
+            "url": "https://vod-fy-mod.crunchyrollcdn.com/static/e00362277a00362278jajp/1/clean/subtitle-591361-zh-CN-1782241598.ass?t=exp=1786010882~acl=/static/e00362277a00362278jajp/1/clean/subtitle-591361-zh-CN-1782241598.ass~hmac=3f202d0741d8d3242261d061ca4fad51418e1ae46e0e449a7636fcea6d108453"
+        },
+        "zh-HK": {
+            "format": "ass",
+            "language": "zh-HK",
+            "url": "https://vod-fy-mod.crunchyrollcdn.com/static/e00362277a00362278jajp/1/clean/subtitle-591369-zh-HK-1782241504.ass?t=exp=1786010882~acl=/static/e00362277a00362278jajp/1/clean/subtitle-591369-zh-HK-1782241504.ass~hmac=b36de59c948dab48a09707b5f3de66f30ae690ed8607c2f74568accf62f1b27d"
+        },
+        "none": {
+            "language": "none"
+        }
+    },
+    "token": "05-ab7c4eac-ccea-44d8-be98-dede7bffde13",
+    "url": "https://www.crunchyroll.com/playback/v2/manifest/GE00362277JAJP/static/e00362277a00362278jajp/1/clean/dash/manifest.mpd?playbackGuid=05-ab7c4eac-ccea-44d8-be98-dede7bffde13&accountid=72459385-8f41-5255-831e-189c0c6e54c6&audioSelection=primary",
+    "versions": [
+        {
+            "audio_locale": "ja-JP",
+            "guid": "GE00362277JAJP",
+            "is_premium_only": true,
+            "media_guid": "GE00362277JAJPV",
+            "original": true,
+            "roles": [
+                "main"
+            ],
+            "season_guid": "GS00362254JAJP",
+            "variant": ""
+        },
+        {
+            "audio_locale": "en-US",
+            "guid": "GE00362277ENUS",
+            "is_premium_only": true,
+            "media_guid": "GE00362277ENUSV",
+            "original": false,
+            "roles": [
+                "dub",
+                "description"
+            ],
+            "season_guid": "GS00362254ENUS",
+            "variant": ""
+        },
+        {
+            "audio_locale": "id-ID",
+            "guid": "GE00362277IDID",
+            "is_premium_only": true,
+            "media_guid": "GE00362277IDIDV",
+            "original": false,
+            "roles": [
+                "dub"
+            ],
+            "season_guid": "GS00362254IDID",
+            "variant": ""
+        },
+        {
+            "audio_locale": "de-DE",
+            "guid": "GE00362277DEDE",
+            "is_premium_only": true,
+            "media_guid": "GE00362277DEDEV",
+            "original": false,
+            "roles": [
+                "dub",
+                "description"
+            ],
+            "season_guid": "GS00362254DEDE",
+            "variant": ""
+        },
+        {
+            "audio_locale": "fr-FR",
+            "guid": "GE00362277FRFR",
+            "is_premium_only": true,
+            "media_guid": "GE00362277FRFRV",
+            "original": false,
+            "roles": [
+                "dub",
+                "description"
+            ],
+            "season_guid": "GS00362254FRFR",
+            "variant": ""
+        },
+        {
+            "audio_locale": "ar-SA",
+            "guid": "GE00362277ARSA",
+            "is_premium_only": true,
+            "media_guid": "GE00362277ARSAV",
+            "original": false,
+            "roles": [
+                "dub"
+            ],
+            "season_guid": "GS00362254ARSA",
+            "variant": ""
+        },
+        {
+            "audio_locale": "hi-IN",
+            "guid": "GE00362277HIIN",
+            "is_premium_only": true,
+            "media_guid": "GE00362277HIINV",
+            "original": false,
+            "roles": [
+                "dub"
+            ],
+            "season_guid": "GS00362254HIIN",
+            "variant": ""
+        },
+        {
+            "audio_locale": "ta-IN",
+            "guid": "GE00362277TAIN",
+            "is_premium_only": true,
+            "media_guid": "GE00362277TAINV",
+            "original": false,
+            "roles": [
+                "dub"
+            ],
+            "season_guid": "GS00362254TAIN",
+            "variant": ""
+        },
+        {
+            "audio_locale": "te-IN",
+            "guid": "GE00362277TEIN",
+            "is_premium_only": true,
+            "media_guid": "GE00362277TEINV",
+            "original": false,
+            "roles": [
+                "dub"
+            ],
+            "season_guid": "GS00362254TEIN",
+            "variant": ""
+        },
+        {
+            "audio_locale": "th-TH",
+            "guid": "GE00362277THTH",
+            "is_premium_only": true,
+            "media_guid": "GE00362277THTHV",
+            "original": false,
+            "roles": [
+                "dub"
+            ],
+            "season_guid": "GS00362254THTH",
+            "variant": ""
+        }
+    ],
+    "videoContainer": "dash",
+    "drm": {
+        "name": "widevine",
+        "drmUrl": "https://www.crunchyroll.com/license/v1/license/widevine?specconform=true"
+    }
+}

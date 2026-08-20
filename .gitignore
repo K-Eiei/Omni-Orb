@@ -1,0 +1,9 @@
+.venv/
+logs/
+downloads/
+Logs/
+.claude/
+subtitles/
+iq_cookies.txt
+.gitignore/
+playwright_profile/
